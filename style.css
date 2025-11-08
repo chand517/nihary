@@ -1,0 +1,91 @@
+.navbar{
+    background-image: url(./nihary.PNG);
+    width: 100%;
+    height: 650px;
+position: absolute;
+
+}
+.icon1{
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgb(202, 197, 197);
+    text-align: center;
+    padding-top: 28px;
+    position: relative;
+    background-color:rgba(241, 252, 251, 0.144);
+    left: 70px;
+    top: 250px; 
+}
+.fa-chevron-left{
+    font: bold;
+    /* border: 5px solid rebeccapurple; */
+   
+}
+:hover .fa-chevron-left{
+color: red;
+transition:  background-color 0.5s ease;;
+}
+.icon2{
+    position: relative;
+    top: 170px;
+    left: 1200px;
+    color: aliceblue;
+    border: 1px solid red;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    padding-top: 25px;
+    background-color: antiquewhite;
+}
+:hover .fa-chevron-right{
+color: red;
+transition:  background-color 0.5s ease;;
+}
+.nav_bottum{
+    position: relative;
+    top: 430px;
+    display: flex;
+    
+
+}
+ul{
+    background-color: burlywood;
+    width: 1305px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+li{
+    text-decoration: none;
+    display: inline;
+    color: white;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+
+}
+:hover li{
+    color: #e71010;
+    /* background-color: aliceblue; */
+}
+.gool{
+    position: relative;
+    top: 410px;
+    left: 720px;
+    color: aliceblue;
+
+}
+.goold{
+    position: relative;
+    top: 392px;
+    left: 700px;
+    color: aliceblue;
+}
+.search{
+    border: 1px solid  red;
+    width: 100px;
+    height: 100px;
+}
+ 
